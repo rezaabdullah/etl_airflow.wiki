@@ -10,5 +10,5 @@ Apache Airflow is a platform to programmatically author, schedule and monitor wo
 6. Historic Data: How to backfill/rerun historical data?
 
 **Please click on the following links to know more about Airflow**
-* Airflow Architecture
+* [Airflow Architecture](https://github.com/rezaabdullah/etl_airflow/wiki/Airflow-Architecture)
 * Airflow Key Concepts
